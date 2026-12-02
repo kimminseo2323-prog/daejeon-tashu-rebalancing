@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/banner.svg" width="100%" alt="대전 공영자전거 타슈 이용패턴 — 22개월 이력 정제, K-Means 대여소 유형화"></p>
+
 # 대전교통공사 공영자전거(타슈) 이용패턴·재배치 분석
 
 2024.03 – 2024.07 · 라임솔루션 (발주처: 대전교통공사) · 역할: 전처리 · EDA · 통계검증 · K-Means 군집 · QGIS 시각화
