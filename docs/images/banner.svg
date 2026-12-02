@@ -4,7 +4,7 @@
 <filter id="s" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#141414" flood-opacity=".10"/></filter></defs>
 <rect x="1" y="1" width="1198" height="358" rx="20" fill="#FBFAF7"/><rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#g)"/>
 <rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#E3DDD2" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="358" rx="4" fill="#0CA678"/>
+<clipPath id="fr"><rect x="1" y="1" width="1198" height="358" rx="20"/></clipPath><rect x="1" y="1" width="8" height="358" fill="#0CA678" clip-path="url(#fr)"/>
 <text x="52" y="61" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,'Apple SD Gothic Neo','Malgun Gothic',monospace" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#087F5B">PUBLIC DATA · 라임솔루션 · 대전교통공사 · 2024.03–07</text>
 <text x="50" y="107" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="34.0" font-weight="800" letter-spacing="-1" fill="#141414">대전 공영자전거 타슈 이용패턴</text>
 <text x="52" y="156" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="16.0" fill="#3B372F">어떤 대여소가 언제 비고 넘치는지</text><text x="52" y="179" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="16.0" fill="#3B372F">22개월 이력으로 찾고 유형을 나눴습니다</text>
